@@ -1444,7 +1444,7 @@ class Guake(SimpleGladeApp):
         # it, then os.replace() onto the real path. os.replace is atomic, so a
         # restore always sees either the previous complete file or the new one.
         # Finally fsync the directory so the rename itself survives power loss.
-        tmp_file = session_file.with_name(f"{filename}.tmp")
+        tmp_file = session_file.with_name(f"{session_file.name}.tmp")
         with tmp_file.open("w", encoding="utf-8") as f:
             json.dump(config, f, ensure_ascii=False, indent=4)
             f.flush()
