@@ -40,11 +40,11 @@ local_scheme = "no-local-version"
 
 [tool.black]
 line-length = 100
-target-version = ['py36']
+target-version = ['py38']
 include = '\.pyi?$'
 
 [tool.pylint.main]
-jobs = 4
+jobs = 0
 
 [tool.pylint.format]
 max-line-length = 100
@@ -54,7 +54,6 @@ disable = [
     "arguments-differ",
     "attribute-defined-outside-init",
     "broad-exception-caught",
-    "broad-exception-raised",
     "consider-using-ternary",
     "deprecated-method",
     "deprecated-module",

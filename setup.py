@@ -2,7 +2,7 @@
 
 import setuptools
 
-# setup_requires + use_scm_version keep `python setup.py ...` (used by the
-# Makefile) working without build isolation; the setuptools_scm settings
-# themselves live in pyproject.toml under [tool.setuptools_scm].
-setuptools.setup(setup_requires=["setuptools_scm>=8,<9"], use_scm_version=True)
+# Only kept because the Makefile still runs `python setup.py ...`. All configuration
+# lives in pyproject.toml; setuptools_scm comes from the dev environment (Pipfile)
+# for these direct calls, and from [build-system].requires for pip / build.
+setuptools.setup()
