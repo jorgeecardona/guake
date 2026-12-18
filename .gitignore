@@ -86,3 +86,6 @@ guake/_version.py
 guake/paths.py
 guake/paths.py.dev
 RELEASENOTES.rst
+
+# Local conversation logs (never committed)
+logs/
